@@ -1,0 +1,1 @@
+ [[Home|https://github.com/peteasa/parallella/wiki/Home]] | [[About|meta-exotic-overview]] | [[yocto About|parallella-yoctobuild-overview]] | [[Yocto Build|https://github.com/peteasa/parallella-yoctobuild/wiki/Home]] | [[Credits|https://github.com/peteasa/parallella-yoctobuild/wiki/Acknowledgement-and-Credits]]
