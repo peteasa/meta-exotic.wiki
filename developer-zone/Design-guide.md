@@ -1,8 +1,6 @@
 <sup>[[Home|Home]] / Design Guide</sup>
 
-<sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]]todo  [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]]todo</sup>
-
-THIS PAGE IS WORK IN PROGRESS
+<sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Introduction]]</sup>
 
 [[Introduction]]
 
@@ -11,10 +9,10 @@ THIS PAGE IS WORK IN PROGRESS
 3. [[Introducing EXOTIC defines|Introducing-EXOTIC-defines]]
 4. [[Interesting defaults|Interesting-defaults]]
 
-[[Per Yocto Recipe Details||Per-Yocto-Recipe-Details]]
+[[Per Yocto Recipe Details|Per-Yocto-Recipe-Details]]
 
 [[Recipe Creation Workflow|Recipe-Creation-Workflow]]
 
 [[References]]
 
-<sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]]todo  [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]]todo</sup>
+<sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Introduction]]</sup>

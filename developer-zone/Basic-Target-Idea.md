@@ -2,6 +2,8 @@
 
 <sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Introduction]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Basic Poky SDK Idea|Basic-Poky-SDK-Idea]]</sup>
 
+####gcc build in Yocto
+
 Yocto follows the basic flow to create gcc, so for [[gcc]] as an example.  First [[gcc-cross-initial]] is used to create a simple first stage compiler (host=x86_64-linux, target=arm-poky-linux-gnueabi).  In yocto this is installed in:
 
 1. sysroots/x86_64-linux (${[[STAGING_DIR_HOST|https://github.com/peteasa/meta-exotic/wiki/Glossary#staging_dir_host]]}/ )
@@ -20,6 +22,8 @@ Now the [[gcc]] compiler is built for the target (host=arm-poky-linux-gnueabi, t
 
 * sysroots/parallella-hdmi (${[[STAGING_DIR_HOST|https://github.com/peteasa/meta-exotic/wiki/Glossary#staging_dir_host]]})
 
-For an exotic processor / microcontroller we modify this basic flow by adding a new target (EXOTIC_TARGET_?) so the final [[epiphany-elf-gcc]] build uses for example EXOTIC_TARGET_SYS for the target configuration.  To facilitate this in yocto we keep a copy of the original TARGET_? variables in a set of new variables TARGET_?_GVARIABLE and then assign EXOTIC_TARGET_? so that the epiphany-elf compiler is built (host=arm-poky-linux-gnueabi, target=epiphany-elf).  Similar changes are made to the earlier compiler stages.
+####exotic gcc build in Yocto
+
+For an exotic processor / microcontroller we modify this basic flow by adding a new target (EXOTIC_TARGET_?) so the final [[epiphany-elf-gcc]] build uses for example EXOTIC_TARGET_SYS for the target configuration.  To facilitate this in yocto we keep a copy of the original TARGET_? variables in a set of new variables ?_GVARIABLE and then assign EXOTIC_TARGET_? so that the epiphany-elf compiler is built (host=arm-poky-linux-gnueabi, target=epiphany-elf).  Similar changes are made to the earlier compiler stages.  The details of this are found in a later section (see [[Introducing EXOTIC defines|Introducing-EXOTIC-defines]]).
 
 <sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Introduction]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Basic Poky SDK Idea|Basic-Poky-SDK-Idea]]</sup>
