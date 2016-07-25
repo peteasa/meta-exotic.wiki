@@ -1,8 +1,8 @@
 **Developer Zone**
 
-**Tips**
+**Design Guide**
 - 
 
-**How it works**
-- 
+**Glossary**
+- [[Glossary]]
 
