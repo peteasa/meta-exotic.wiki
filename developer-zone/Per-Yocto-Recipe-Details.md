@@ -2,28 +2,30 @@
 
 <sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Introduction]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Recipe Creation Workflow|Recipe-Creation-Workflow]]</sup>
 
-[[binutils-cross]] [[epiphany-elf-binutils-cross]]
-[[gcc-source]] [[epiphany-elf-gcc-source]]
-[[gcc-cross-initial]] [[epiphany-elf-gcc-cross-initial]]
-[[binutils]] [[epiphany-elf-binutils]]
-[[libgcc-initial]]
-[[glibc-initial]]
-[[glibc]]
-[[gcc-cross]] [[epiphany-elf-gcc-cross]]
-[[libgcc]] [[epiphany-elf-libgcc]] [[epiphany-elf-libgloss]] [[epiphany-elf-newlib]]
-[[gcc-runtime]] [[epiphany-elf-gcc-runtime]]
-[[gcc-sanitizers]]
-[[gcc]] [[epiphany-elf-gcc]]
-[[libgfortran]]
+####Yocto basic recipes
 
-Yocto sdk recipes:
+[[binutils-cross]] [[epiphany-elf-binutils-cross]]<br>
+[[gcc-source]] [[epiphany-elf-gcc-source]]<br>
+[[gcc-cross-initial]] [[epiphany-elf-gcc-cross-initial]]<br>
+[[binutils]] [[epiphany-elf-binutils]]<br>
+[[libgcc-initial]]<br>
+[[glibc-initial]]<br>
+[[glibc]]<br>
+[[gcc-cross]] [[epiphany-elf-gcc-cross]]<br>
+[[libgcc]] [[epiphany-elf-libgcc]] [[epiphany-elf-libgloss]] [[epiphany-elf-newlib]]<br>
+[[gcc-runtime]] [[epiphany-elf-gcc-runtime]]<br>
+[[gcc-sanitizers]]<br>
+[[gcc]] [[epiphany-elf-gcc]]<br>
+[[libgfortran]]<br>
 
-[[binutils-cross-canadian]] [[epiphany-elf-binutils-cross-canadian]]
-[[gcc-crosssdk-initial]]
-[[binutils-crosssdk]]
-[[gcc-crosssdk]]
-[[epiphany-elf-newlib-nativesdk]]
-[[gcc-cross-canadian]] [[epiphany-elf-gcc-cross-canadian]]
+####Yocto sdk recipes
+
+[[binutils-cross-canadian]] [[epiphany-elf-binutils-cross-canadian]]<br>
+[[gcc-crosssdk-initial]]<br>
+[[binutils-crosssdk]]<br>
+[[gcc-crosssdk]]<br>
+[[epiphany-elf-newlib-nativesdk]]<br>
+[[gcc-cross-canadian]] [[epiphany-elf-gcc-cross-canadian]]<br>
 
 Possible future work:
 
