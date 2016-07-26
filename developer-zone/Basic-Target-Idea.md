@@ -1,4 +1,4 @@
-<sup>[[Home|Home]] / [[Design Guide|Design-guide]] / [[Introduction]] / Basic Target Idea</sup>
+<sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|https://github.com/peteasa/parallella-yoctobuild/wiki/Home]] / [[meta-exotic|Home]] / [[Design Guide|Design-guide]] / [[Introduction]] / Basic Target Idea</sup>
 
 <sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Introduction]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Basic Poky SDK Idea|Basic-Poky-SDK-Idea]]</sup>
 

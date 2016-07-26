@@ -1,4 +1,4 @@
-<sup>[[Home|Home]] / [[Design Guide|Design-guide]] / [[Introduction]] / Basic Poky SDK Idea</sup>
+<sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|https://github.com/peteasa/parallella-yoctobuild/wiki/Home]] / [[meta-exotic|Home]] / [[Design Guide|Design-guide]] / [[Introduction]] / Basic Poky SDK Idea</sup>
 
 <sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Basic Target Idea|Basic-Target-Idea]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Introducing EXOTIC defines|Introducing-EXOTIC-defines]]</sup>
 

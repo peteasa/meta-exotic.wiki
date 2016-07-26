@@ -1,4 +1,4 @@
-<sup>[[Home|Home]] / [[Design Guide|Design-guide]] / Per Yocto Recipe Details</sup>
+<sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|https://github.com/peteasa/parallella-yoctobuild/wiki/Home]] / [[meta-exotic|Home]] / [[Design Guide|Design-guide]] / Per Yocto Recipe Details</sup>
 
 <sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Introduction]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Recipe Creation Workflow|Recipe-Creation-Workflow]]</sup>
 
