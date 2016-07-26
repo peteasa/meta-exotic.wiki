@@ -17,7 +17,10 @@
 
 ##SSTATE_SWSPEC
 [[SSTATE_SWSPEC]] is used in the system state algorithms. (see [[SSTATE_SWSPEC]] for more details)
- 
+
+##STAGING_BINDIR_TOOLCHAIN
+[[STAGING_BINDIR_TOOLCHAIN]] is used to configure the PATH to locate the tools needed to build a component. (see [[STAGING_BINDIR_TOOLCHAIN]] for more details)
+
 ##STAGING_DIR_HOST
 [[STAGING_DIR_HOST]] is the default location of the build products in the host file system.  The files are staged in specific folders so that when they are installed on a target the appropriate directory structure is created. (see [[STAGING_DIR_HOST]] for more details)
 
