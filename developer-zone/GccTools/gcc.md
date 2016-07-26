@@ -15,7 +15,7 @@ Program prefix is:
 * TARGET_PREFIX = "${TARGET_SYS}-" = arm-poky-linux-gnueabi-
 
 PN = "gcc-${PV}"
-[[WORKDIR]] = "${BASE_WORKDIR}/${MULTIMACH_TARGET_SYS}/${PN}/${EXTENDPE}${PV}-${PR}"
-[[SSTATE_SWSPEC]] = "sstate:${BPN}::${PV}:${PR}::${SSTATE_VERSION}:"
-[[STAMP]] = "${STAMPS_DIR}/${MULTIMACH_TARGET_SYS}/${PN}/${EXTENDPE}${PV}-${PR}"
-[[STAMPCLEAN]] = "${STAMPS_DIR}/${MULTIMACH_TARGET_SYS}/${PN}/*-*"
+[[WORKDIR]] = "${BASE_WORKDIR}/${MULTIMACH_TARGET_SYS}/${PN}/${EXTENDPE}${PV}-${PR}"<br>
+[[SSTATE_SWSPEC]] = "sstate:${BPN}::${PV}:${PR}::${SSTATE_VERSION}:"<br>
+[[STAMP]] = "${STAMPS_DIR}/${MULTIMACH_TARGET_SYS}/${PN}/${EXTENDPE}${PV}-${PR}"<br>
+[[STAMPCLEAN]] = "${STAMPS_DIR}/${MULTIMACH_TARGET_SYS}/${PN}/*-*"<br>

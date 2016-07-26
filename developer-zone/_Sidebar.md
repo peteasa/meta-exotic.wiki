@@ -6,6 +6,3 @@
 - [[Recipe Creation Workflow|Recipe-Creation-Workflow]]
 - [[References]]
 
-**Glossary**
-- [[Glossary|https://github.com/peteasa/meta-exotic/wiki/Glossary]]
-

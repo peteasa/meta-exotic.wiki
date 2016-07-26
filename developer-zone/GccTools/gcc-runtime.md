@@ -1,0 +1,16 @@
+<sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|https://github.com/peteasa/parallella-yoctobuild/wiki/Home]] / [[meta-exotic|Home]] / [[Design Guide|Design-guide]] / [[Per Yocto Recipe Details]] / gcc-runtime</sup>
+
+Uses:
+
+* [[gcc-source]] shared source folder ([[WORKDIR]] = tmp/work-shared/gcc-5.2.0-r0)
+* [[gcc-cross]] (virtual/arm-poky-linux-gnueabi-gcc)
+* [[libgcc]]
+
+Produces target sysroot in:
+
+* [[STAGING_DIR_HOST]] = "${STAGING_DIR}/${MACHINE}" = sysroots/parallella-hdmi
+
+Program prefix is:
+
+* TARGET_PREFIX = "${TARGET_SYS}-" = arm-poky-linux-gnueabi-
+
