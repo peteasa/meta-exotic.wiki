@@ -8,7 +8,7 @@ Uses:
 
 Produces target sysroot in:
 
-* [[STAGING_DIR_HOST]] = "${STAGING_DIR}/${MACHINE}" = sysroots/parallella-hdmi (default)
+* [[STAGING_DIR_HOST]] = "${STAGING_DIR}/${MACHINE}" = sysroots/parallella-hdmi
 
 Program prefix is:
 
