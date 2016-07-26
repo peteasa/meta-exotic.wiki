@@ -10,7 +10,14 @@ Produces target sysroot in:
 
 * [[STAGING_DIR_HOST]] = "${STAGING_DIR}/${MACHINE}" = sysroots/parallella-hdmi
 
-Program prefix is:
 
-* TARGET_PREFIX = "${TARGET_SYS}-" = arm-poky-linux-gnueabi-
+Configured with:
+<pre>--host=arm-poky-linux-gnueabi --target=arm-poky-linux-gnueabi
+--with-sysroot=/not/exist
+--with-build-sysroot=sysroots/parallella-hdmi
+</pre>
 
+Provides / depends on:
+<pre>PROVIDES = "virtual/${TARGET_PREFIX}compilerlibs"
+DEPENDS = "virtual/${TARGET_PREFIX}gcc virtual/${TARGET_PREFIX}g++ libgcc"
+</pre>
