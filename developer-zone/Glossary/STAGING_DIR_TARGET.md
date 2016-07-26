@@ -5,6 +5,7 @@
 
 * bitbake.conf: TOOLCHAIN_OPTIONS = " --sysroot=${STAGING_DIR_TARGET}"
 * sstate.bbclass: staging_target = d.getVar('STAGING_DIR_TARGET', True)
+
 `STAGING_DIR_TARGET` default is defined in bitbake.conf but may be altered in other places:
 
 * bitbake.conf: STAGING_DIR_TARGET = "${STAGING_DIR}/${MACHINE}"
@@ -12,4 +13,5 @@
 * crosssdk.bbclass: STAGING_DIR_TARGET = "${STAGING_DIR}/${SDK_ARCH}-${SDKPKGSUFFIX}${SDK_VENDOR}-${SDK_OS}"
 * nativesdk.bbclass: STAGING_DIR_TARGET = "${STAGING_DIR}/${[[MULTIMACH_TARGET_SYS]]}"
 * multilib.conf: STAGING_DIR_TARGET = "${STAGING_DIR}/${MLPREFIX}${MACHINE}"
+
 In addition [[TOOLCHAIN_OPTIONS]] may be replaced see ([[TOOLCHAIN_OPTIONS]])

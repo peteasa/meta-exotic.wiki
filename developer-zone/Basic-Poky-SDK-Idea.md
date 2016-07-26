@@ -13,7 +13,7 @@ Take [[gcc-cross-canadian]] as an example.  First [[gcc-crosssdk-initial]] is us
 
 This compiler is then used by [[glibc]] (host=x86_64-pokysdk-linux, target=x86_64-pokysdk-linux) to produce libraries to enable the next stage build.  In yocto these are installed in:
 
-* sysroots/x86_64-nativesdk-pokysdk-linux ("${STAGING_DIR}/${[[MULTIMACH_HOST_SYS]]}")
+* sysroots/x86_64-nativesdk-pokysdk-linux ("${STAGING_DIR}/${[[MULTIMACH_HOST_SYS|https://github.com/peteasa/meta-exotic/wiki/Glossary#multimach_host_sys]]}")
 
 Now the [[gcc-crosssdk]] compiler is built (host=x86_64-linux, target=x86_64-pokysdk-linux) that is capable of building the final compiler.  In yocto this is installed in:
 

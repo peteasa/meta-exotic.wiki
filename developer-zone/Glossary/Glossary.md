@@ -1,4 +1,4 @@
-<sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|https://github.com/peteasa/parallella-yoctobuild/wiki/Home]] / [[meta-exotic|Home]] / Glossary</sup>
+<sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|https://github.com/peteasa/parallella-yoctobuild/wiki/Home]] / [[meta-exotic|Home]] / [[Design Guide|Design-guide]] / Glossary</sup>
 
 ##BASE_WORKDIR
 [[BASE_WORKDIR]] is the root folder for all work directories that is used by bitbake to store the build artifacts.  (see [[BASE_WORKDIR]] for more details)

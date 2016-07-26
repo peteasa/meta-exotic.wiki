@@ -4,6 +4,7 @@
 [[STAGING_DIR_TARGET]] is used to configure the location on the target where the files might be expected.
 
 * state.bbclass: staging_host = d.getVar('STAGING_DIR_HOST', True)
+
 By default the staging location is defined in staging.bbclass and is modified as necessary:
 
 * staging.bbclass: do_populate_sysroot[sstate-outputdirs] = "${STAGING_DIR_HOST}/"
@@ -11,6 +12,7 @@ By default the staging location is defined in staging.bbclass and is modified as
 * [[libgcc-initial]]: do_populate_sysroot[sstate-outputdirs] = "${[[STAGING_DIR_TCBOOTSTRAP]]}/"
 * [[glibc-initial]]: do_populate_sysroot[sstate-outputdirs] = "${[[STAGING_DIR_TCBOOTSTRAP]]}/"
 * [[gcc-cross-initial]]: do_populate_sysroot[sstate-outputdirs] = "${STAGING_DIR_HOST}/ ${[[STAGING_DIR_TCBOOTSTRAP]]}/${target_base_libdir}/"
+
 To complicate things the value of `STAGING_DIR_HOST` and the other variables may also be changed:
 
 * bitbake.conf: STAGING_DIR_HOST = "${STAGING_DIR}/${MACHINE}"

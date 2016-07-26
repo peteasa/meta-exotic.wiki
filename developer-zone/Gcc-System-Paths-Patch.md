@@ -10,14 +10,14 @@ The location of the libraries path (seen in the output of gcc --print-search-dir
 #endif /* ! GCC_DEFAULTS_H */
 </pre>
 
-**Note** for epiphany-elf cross compile build setting `SYSTEMHEADERS` ensures that epiphany-elf-gcc picks up the correct header files from:
+**Note:** for epiphany-elf cross compile build setting `SYSTEMHEADERS` ensures that epiphany-elf-gcc picks up the correct header files from:
 
 * SYSTEMHEADERS="/usr/epiphany-elf/include"
 
 Unfortunately setting `SYSTEMLIBS1` up to the correct default moves the library files to the wrong directory:
 
 * The following does not work:  SYSTEMLIBS1 = "${target_libdir}" = "/usr/lib/epiphany-elf/"
-** results in library search paths  /usr/lib/epiphany-elf/epiphany-elf/4.8.2 and /usr/lib/epiphany-elf
+ * results in library search paths  /usr/lib/epiphany-elf/epiphany-elf/4.8.2 and /usr/lib/epiphany-elf
 * The following does not work:  SYSTEMLIBS1 = "${target_libdir}" = "/usr/lib/"
-** results in library search path /usr/lib/epiphany-elf/4.8.2 and /usr/lib/
+ * results in library search path /usr/lib/epiphany-elf/4.8.2 and /usr/lib/
 

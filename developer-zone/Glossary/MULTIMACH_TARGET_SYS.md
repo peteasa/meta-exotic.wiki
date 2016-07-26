@@ -6,6 +6,7 @@
 * cache.py: self.stampclean = self.getvar('STAMPCLEAN', metadata)
 * sstate.bbclass: stamp_clean = d.getVar("STAMPCLEAN", True)
 * sstatesig.py: localdata.setVar('MULTIMACH_TARGET_SYS', '*')
+
 The default setting for this is found in the bitbake.conf file and modified in other places:
 
 * bitbake.conf: MULTIMACH_TARGET_SYS = "${[[PACKAGE_ARCH]]}${[[TARGET_VENDOR]]}-${[[TARGET_OS]]}"
