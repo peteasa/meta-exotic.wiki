@@ -13,7 +13,7 @@ The [meta-epiphany (elink-redesign branch)](https://github.com/peteasa/meta-epip
 Building cross compilers is complex so I have provided a guide to the [[design|Design-guide]] of meta-exotic in an attempt to make it easier to get started with this layer.
 
 ### Navigation
-| meta-exotic <br>layer | meta-epiphany <br>layer | Developer notes | Instructions for <br>contributors |
+| meta-exotic <br>layer | meta-epiphany <br>layer | Developer guide | Instructions for <br>contributors |
 |:---:|:---:|:---:|:---:|
-| [[https://github.com/peteasa/parallella/wiki/images/nuvola/source_py.png]] | [[https://github.com/peteasa/parallella/wiki/images/nuvola/source_py.png]] | [[https://github.com/peteasa/parallella/wiki/images/nuvola/core.png]] | [[https://github.com/peteasa/parallella/wiki/images/nuvola/package_development.png]] | [[https://github.com/peteasa/parallella/wiki/images/nuvola/source_py.png]] | [[https://github.com/peteasa/parallella/wiki/images/nuvola/readme.png]] |
-| [meta-exotic (elink-redesign branch)](https://github.com/peteasa/meta-exotic/tree/elink-redesign) | [meta-epiphany (elink-redesign branch)](https://github.com/peteasa/meta-epiphany/tree/elink-redesign) | [[Developer notes|Developer-notes]] | [[meta-exotic layer|https://github.com/peteasa/meta-exotic/wiki/Home]] | [[Instructions for contributors|Instructions-for-contributors]] |
+| [[https://github.com/peteasa/parallella/wiki/images/nuvola/source_py.png]] | [[https://github.com/peteasa/parallella/wiki/images/nuvola/source_py.png]] | [[https://github.com/peteasa/parallella/wiki/images/nuvola/package_development.png]] | [[https://github.com/peteasa/parallella/wiki/images/nuvola/readme.png]] |
+| [meta-exotic (elink-redesign branch)](https://github.com/peteasa/meta-exotic/tree/elink-redesign) | [meta-epiphany (elink-redesign branch)](https://github.com/peteasa/meta-epiphany/tree/elink-redesign) | [[Developer guide|Developer-guide]] | [[Instructions for contributors|https://github.com/peteasa/parallella-yoctobuild/wiki/Instructions-for-contributors]] |
