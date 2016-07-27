@@ -2,7 +2,7 @@
 
 <sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Introduction]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Basic Target Idea|Basic-Target-Idea]]</sup>
 
-With [the parent project](https://github.com/peteasa/parallella/wiki/Home) it is now possible to start with an HDL design, create the necessary Linux Kernel drivers and create a Linux distribution that includes this design that can be loaded onto the Parallella board either via a web based update (using [Smart](https://labix.org/smart)) or by creating an SD card.  The design may require changes to the [oh (Open Hardware)](https://github.com/parallella/oh) design and associated changes kernel modules and to the Epiphany SDK that is used to drive the communication with the 16 core Epiphany chip.  It is useful to be able to "track" the latest changes in [oh (Open Hardware)](https://github.com/parallella/oh) and libraries ([epiphany-libs](https://github.com/adapteva/epiphany-libs)).
+With [the parent project](https://github.com/peteasa/parallella/wiki/Home) it is now possible to start with an HDL design, create the necessary Linux Kernel drivers and create a Linux distribution that includes this design that can be loaded onto the Parallella board either via a web based update (using [Smart](https://labix.org/smart)) or by creating an SD card.  The design may require changes to the [oh (Open Hardware)](https://github.com/parallella/oh) design and associated changes kernel modules and to the Epiphany SDK that is used to drive the communication with the 16 core [Epiphany processor](http://www.adapteva.com/epiphanyiii).  It is useful to be able to "track" the latest changes in [oh](https://github.com/parallella/oh) and libraries ([epiphany-libs](https://github.com/adapteva/epiphany-libs)).
 
 All of this is possible if you build each piece separately and then integrate.  For example it is possible to clone [epiphany-libs](https://github.com/adapteva/epiphany-libs) onto the parallella board and build the SDK libraries on the target.  Then with the latest epiphany-libs you can build on the target the application code that uses the new features.  It is also possible to use the official binaries for the Epiphany SDK that include the arm cross compiler for the Epiphany processor on the target (available from http://downloads.parallella.org/esdk/esdk.2016.3.1_linux_armv7l.tar.gz) or on the build machine.
 
@@ -13,5 +13,6 @@ With the help of the great work done by [Yocto](http://www.yoctoproject.org/docs
 Now I wonder.... if it is possible to build the [oh](https://github.com/parallella/oh) fpga from a single Makefile.... and Yocto can co-ordinate the build of a Linux distribution using Makefiles etc... then...
 
 But I digress...  Click on the following link to learn a bit more about how the meta-exotic layer works:
+
 <sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Introduction]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Basic Target Idea|Basic-Target-Idea]]</sup>
 

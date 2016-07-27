@@ -17,4 +17,5 @@
 [[References]]
 
 Click on the link below to continue to the first page:
+
 <sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Introduction]]</sup>

@@ -31,4 +31,4 @@ Possible future work:
 
 avr-libc
 
-<sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Introduction]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Recipe Creation Workflow|Recipe-Creation-Workflow]]</sup>
+<sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Interesting defaults|Interesting-defaults]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Recipe Creation Workflow|Recipe-Creation-Workflow]]</sup>
