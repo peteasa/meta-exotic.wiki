@@ -45,6 +45,8 @@ TARGET_SYS="epiphany-elf"
 
 ####Description of the above flow:
 
+Perhaps you are new to Yocto.. if so well done for reading to this point.  If you want a quick overview of the variables and the syntax have a quick look at the links on the [Basic syntax](Basic-syntax) page.  If not read on for a brief description of the above steps.
+
 Step 1. generates "arm-poky-linux-gnueabi" from `TARGET_ARCH`, `TARGET_VENDOR` and `TARGET_OS`, but only when the variables are expanded.
 
 Step 2. ensures that if there are no bb files that use the `EXOTIC_TARGET_SYS` variable that a suitable default value is used.  Step 3 overwrites this with "epiphany-elf" and as no further changes are made this is what `EXOTIC_TARGET_SYS` will have when bitbake takes any action with this variable.
