@@ -1,15 +1,18 @@
 <sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|https://github.com/peteasa/parallella-yoctobuild/wiki/Home]] / [[meta-exotic|Home]] / [[Design Guide|Design-guide]] / Introduction</sup>
 
-<sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Design Guide|Design-guide]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Basic Target Idea|Basic-Target-Idea]]</sup>
+<sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Design Guide|Design-guide]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Why use meta-exotic|Why-use-meta-exotic]]</sup>
 
 **Contents**
 
-1. [[Basic Target Idea|Basic-Target-Idea]]
-2. [[Basic Poky SDK Idea|Basic-Poky-SDK-Idea]]
-3. [[Introducing EXOTIC defines|Introducing-EXOTIC-defines]]
-4. [[Interesting defaults|Interesting-defaults]]
+1. [[Why use meta-exotic|Why-use-meta-exotic]]
+2. [[Basic Target Idea|Basic-Target-Idea]]
+3. [[Basic Poky SDK Idea|Basic-Poky-SDK-Idea]]
+4. [[Introducing EXOTIC defines|Introducing-EXOTIC-defines]]
+5. [[Interesting defaults|Interesting-defaults]]
 
 ###Introduction
+
+The meta-exotic layer is designed to make it easy (in theory) to build a cross compiler for a new companion processor.  If you already know about yocto and how yocto creates cross compilers you can skip to the most important page that describes [[how meta-exotic overrides key variable to build gcc for a foreign CPU or microcontroller|Introducing-EXOTIC_defines]].  If you are already confused and want to get an overview of yocto first then [read this quick start guide](http://www.yoctoproject.org/docs/latest/yocto-project-qs/yocto-project-qs.html).  If not then read on!
 
 When gcc is built the following steps are taken
 
@@ -24,4 +27,5 @@ The result of this process is that various files are produced that form the comp
 
 This basic flow is followed by the Yocto build system and extended by the meta-exotic layer to allow multiple Microcontroller compilers to be built and installed on the target system.
 
-<sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Design Guide|Design-guide]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Per Yocto Recipe Details|Per-Yocto-Recipe-Details]]</sup>
+Click on the link below to continue to the next page:
+<sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Design Guide|Design-guide]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Why use meta-exotic|Why-use-meta-exotic]]</sup>

@@ -1,6 +1,6 @@
 <sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|https://github.com/peteasa/parallella-yoctobuild/wiki/Home]] / [[meta-exotic|Home]] / [[Design Guide|Design-guide]] / [[Introduction]] / Basic Target Idea</sup>
 
-<sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Introduction]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Basic Poky SDK Idea|Basic-Poky-SDK-Idea]]</sup>
+<sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Why use meta-exotic|Why-use-meta-exotic]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Basic Poky SDK Idea|Basic-Poky-SDK-Idea]]</sup>
 
 ####gcc build in Yocto
 
@@ -26,4 +26,4 @@ Now the [[gcc]] compiler is built for the target (host=arm-poky-linux-gnueabi, t
 
 For an exotic processor / microcontroller we modify this basic flow by adding a new target (EXOTIC_TARGET_?) so the final [[epiphany-elf-gcc]] build uses for example `EXOTIC_TARGET_SYS` for the target configuration.  To facilitate this in yocto we keep a copy of the original `TARGET_?` variables in a set of new variables `TARGET_?_GVARIABLE` and then assign `EXOTIC_TARGET_?` so that the epiphany-elf compiler can be built (host=arm-poky-linux-gnueabi, target=epiphany-elf).  Similar changes are made to all the compiler stages.  The details of the new variables is found in a later section (see [[Introducing EXOTIC defines|Introducing-EXOTIC-defines]]).
 
-<sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Introduction]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Basic Poky SDK Idea|Basic-Poky-SDK-Idea]]</sup>
+<sup>[[https://github.com/peteasa/parallella/wiki/images/nuvola/1leftarrow.png]][[Why use meta-exotic|Why-use-meta-exotic]] [[https://github.com/peteasa/parallella/wiki/images/nuvola/1rightarrow.png]][[Basic Poky SDK Idea|Basic-Poky-SDK-Idea]]</sup>
