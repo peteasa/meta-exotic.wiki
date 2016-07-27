@@ -45,7 +45,7 @@ TARGET_SYS="epiphany-elf"
 
 ####Description of the above flow:
 
-Perhaps you are new to Yocto.. if so well done for reading to this point.  If you want a quick overview of the variables and the syntax have a quick look at the links on the [Basic syntax](Basic-syntax) page.  If not read on for a brief description of the above steps.
+Perhaps you are new to Yocto.. if so well done for reading to this point.  If you want a quick overview of the variables and the syntax have a quick look at the links on the [Basic syntax](https://github.com/peteasa/parallella-yoctobuild/wiki/Basic-syntax) page.  If not read on for a brief description of the above steps.
 
 Step 1. generates "arm-poky-linux-gnueabi" from `TARGET_ARCH`, `TARGET_VENDOR` and `TARGET_OS`, but only when the variables are expanded.
 
