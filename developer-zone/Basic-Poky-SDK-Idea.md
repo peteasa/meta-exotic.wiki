@@ -6,7 +6,7 @@
 
 Yocto will also produce an SDK that can be used on any compatible build machine to build executable files or libraries for the target processor that may be copied to the target and run.  The same executable could also be built on the target machine if the appropriate build environment has been installed on the target system.
 
-Take [[gcc-cross-canadian]] as an example.  First [[gcc-crosssdk-initial]] is used to create a simple first stage compiler (host=x86_64-linux, target=x86_64-pokysdk-linux).  In yocto this is installed in a staging directory:
+Take [[gcc-cross-canadian]] as an example.  First [[gcc-crosssdk-initial]] is used to create a simple first stage compiler (host=x86_64-linux, target=x86_64-pokysdk-linux).  In yocto this is installed into two staging directories:
 
 1. sysroots/x86_64-linux ("${STAGING_DIR} / ${HOST_ARCH}${HOST_VENDOR}-${HOST_OS}")
 2. sysroots/x86_64-nativesdk-pokysdk-linux-tcbootstrap/opt/poky/2.0.1/sysroots/x86_64-pokysdk-linux/lib ("${STAGING_DIR}/${SDK_ARCH}-${SDKPKGSUFFIX}${SDK_VENDOR}-${SDK_OS}-tcbootstrap / ${target_base_libdir}/")

@@ -4,11 +4,14 @@
 
 ####gcc build in Yocto
 
-Yocto follows the basic flow to create [[gcc]], so for [[gcc]] as an example.  First [[gcc-cross-initial]] is used to create a simple first stage compiler (host=x86_64-linux, target=arm-poky-linux-gnueabi).  In yocto this is installed in a staging directory:
+Yocto follows the basic flow to create [[gcc]], so for [[gcc]] as an example.  First [[gcc-cross-initial]] is used to create a simple first stage compiler (host=x86_64-linux, target=arm-poky-linux-gnueabi).  In yocto the install processes installs the build products into the [[WORKDIR]]/image folder
+
+* ${[[D]]}/${includedir}/gcc-build-internal-initial-${TARGET_SYS}
+
+and then to two staging sysroot directories:
 
 1. sysroots/x86_64-linux (${[[STAGING_DIR_HOST|https://github.com/peteasa/meta-exotic/wiki/Glossary#staging_dir_host]]}/ )
 2. sysroots/parallella-hdmi-tcbootstrap/lib (${STAGING_DIR_TCBOOTSTRAP}/${target_base_libdir}/)
-3. ${D}/${includedir}/gcc-build-internal-initial-${TARGET_SYS}
 
 This compiler is then used by [[glibc]] (host=arm-poky-linux-gnueabi, target=arm-poky-linux-gnueabi) to produce libraries to enable the next stage build.  In yocto these are installed in:
 

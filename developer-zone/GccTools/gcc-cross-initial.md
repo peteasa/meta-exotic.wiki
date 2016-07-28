@@ -10,11 +10,12 @@ Used by:
 * [[glibc]]
 * [[libgcc-initial]]
 
-Produces staging sysroot in:
+Produces staging in two sysroot directories:
 
 * sysroots/x86_64-linux/usr/bin/arm-poky-linux-gnueabi.gcc-cross-initial-arm
 * sysroots/x86_64-linux/usr/include/gcc-build-internal-arm-poky-linux-gnueabi
 * sysroots/x86_64-linux/usr/include/gcc-build-internal-arm-poky-linux-gnueabi/arm-poky-linux-gnueabi/libgcc
+* sysroots/parallella-hdmi-tcbootstrap/lib
 
 Configured with:
 <pre>--host=x86_64-linux --target=arm-poky-linux-gnueabi
@@ -22,25 +23,27 @@ Configured with:
 --with-build-sysroot=work/x86_64-linux/gcc-cross-initial-arm/5.2.0-r0/gcc-5.2.0/build.x86_64-linux.arm-poky-linux-gnueabi/tmpsysroot
 </pre>
 
-Provides / depends on:
-<pre>PN = "gcc-cross-initial-${TARGET_ARCH}"
-PROVIDES = "virtual/${TARGET_PREFIX}gcc-initial"
-DEPENDS = "virtual/${TARGET_PREFIX}binutils ${NATIVEDEPS}"
-CROSS_TARGET_SYS_DIR_append = ".${PN}"
+Provides / depends on:<br>
+PN = "gcc-cross-initial-${TARGET_ARCH}"<br>
+PROVIDES = "virtual/${TARGET_PREFIX}gcc-initial"<br>
+DEPENDS = "virtual/${TARGET_PREFIX}binutils ${NATIVEDEPS}"<br>
+[[CROSS_TARGET_SYS_DIR]]_append = ".${PN}"<br>
 
-do_populate_sysroot[sstate-inputdirs] = "${SYSROOT_DESTDIR}/${STAGING_DIR_HOST}/ ${SYSROOT_DESTDIR}/${STAGING_DIR_TARGET}/${target_base_libdir}/"
-do_populate_sysroot[sstate-outputdirs] = "${STAGING_DIR_HOST}/ ${STAGING_DIR_TCBOOTSTRAP}/${target_base_libdir}/"
-</pre>
-cross.bbclass: STAGING_DIR_HOST = "${STAGING_DIR}/${HOST_ARCH}${HOST_VENDOR}-${HOST_OS}" = sysroots/x86_64-linux<br>
+Notice that gcc-cross-initial build products are put into two output sysroot directories:
+
+do_populate_sysroot[sstate-inputdirs] = "${SYSROOT_DESTDIR}/${[[STAGING_DIR_HOST]]}/ ${SYSROOT_DESTDIR}/${[[STAGING_DIR_TARGET]]}/${target_base_libdir}/"<br>
+do_populate_sysroot[sstate-outputdirs] = "${[STAGING_DIR_HOST]]}/ ${STAGING_DIR_TCBOOTSTRAP}/${target_base_libdir}/"<br>
+
+cross.bbclass: [[STAGING_DIR_HOST]] = "${STAGING_DIR}/${HOST_ARCH}${HOST_VENDOR}-${HOST_OS}" = sysroots/x86_64-linux<br>
 gcc-cross-initial.inc: ${STAGING_DIR_TCBOOTSTRAP}/${target_base_libdir}/" = sysroots/parallella-hdmi-tcbootstrap/lib<br>
-STAGING_DIR_TCBOOTSTRAP = "${STAGING_DIR_TARGET}-tcbootstrap" = sysroots/parallella-hdmi-tcbootstrap<br>
+STAGING_DIR_TCBOOTSTRAP = "${[[STAGING_DIR_TARGET]]}-tcbootstrap" = sysroots/parallella-hdmi-tcbootstrap<br>
 
 populate_sysroot has:
 
 * Staging files from .../sysroot-destdir/.../sysroots/x86_64-linux to .../sysroots/x86_64-linux
- * ${STAGING_DIR_HOST} overridden in cross.bbclass: STAGING_DIR_HOST = "${STAGING_DIR} / ${HOST_ARCH}${HOST_VENDOR}-${HOST_OS}"
+ * ${[[STAGING_DIR_HOST]]} overridden in cross.bbclass: [[STAGING_DIR_HOST]] = "${STAGING_DIR} / ${HOST_ARCH}${HOST_VENDOR}-${HOST_OS}"
 * Staging files from .../sysroot-destdir/.../sysroots/parallella-hdmi/lib to .../sysroots/parallella-hdmi-tcbootstrap/lib
  * ${STAGING_DIR_TCBOOTSTRAP} / ${target_base_libdir}/
-  * "${STAGING_DIR_TARGET}-tcbootstrap"
- * from crosssdk.bbclass: STAGING_DIR_TARGET = "${STAGING_DIR}/${SDK_ARCH}-${SDKPKGSUFFIX}${SDK_VENDOR}-${SDK_OS}"
+  * "${[[STAGING_DIR_TARGET]]}-tcbootstrap"
+ * from crosssdk.bbclass: [[STAGING_DIR_TARGET]] = "${STAGING_DIR}/${SDK_ARCH}-${SDKPKGSUFFIX}${SDK_VENDOR}-${SDK_OS}"
 

@@ -2,7 +2,7 @@
 
 `MULTIMACH_HOST_SYS` is used in [[CCACHE_DIR]] (see ccache.bbclass) to cache build products and in nativesdk.bbclass to define the [[STAGING_DIR_HOST]].  The [[MULTIMACH_TARGET_SYS]] is used to create the [[WORKDIR]] and associated sstate.
 
-* nativesdk.bbclass: [[STAGING_DIR_TARGET]] = "${STAGING_DIR}/${[[MULTIMACH_TARGET_SYS]]}"
+* nativesdk.bbclass: STAGING_DIR_HOST = "${STAGING_DIR}/${MULTIMACH_HOST_SYS}"
 * sanity.bbclass: subprocess.call(d.expand("mv ${STAGING_DIR_NATIVE}${bindir_native}/${MULTIMACH_HOST_SYS} ${STAGING_BINDIR_CROSS}"), shell=True)
 * sanity.bbclass: subprocess.call(d.expand("ln -s ${STAGING_BINDIR_CROSS} ${STAGING_DIR_NATIVE}${bindir_native}/${MULTIMACH_HOST_SYS}"), shell=True)
 
